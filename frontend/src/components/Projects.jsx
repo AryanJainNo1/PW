@@ -50,12 +50,12 @@ const Projects = ({ projects }) => {
                     className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
                   />
                   <div className="absolute top-4 right-4">
-                    <Badge className="bg-white/90 text-gray-900 shadow-md">
+                    <Badge className="bg-white/90 backdrop-blur-sm text-gray-900 shadow-md border border-white/30">
                       {project.status}
                     </Badge>
                   </div>
                   <div className="absolute bottom-4 left-4">
-                    <div className="bg-white/90 backdrop-blur-sm rounded-full p-2 shadow-lg">
+                    <div className="bg-white/80 backdrop-blur-lg rounded-full p-2 shadow-lg border border-white/30">
                       {getProjectIcon(project.name)}
                     </div>
                   </div>
