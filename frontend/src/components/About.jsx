@@ -12,8 +12,9 @@ const About = ({ data }) => {
             About <span className="font-bold">Me</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            A passionate web developer and programmer with hands-on experience in full-stack development, 
-            cloud technologies, and artificial intelligence.
+            I'm passionate about creating technology that solves real problems and makes a positive impact. 
+            When I'm not coding, I'm exploring new AI breakthroughs, learning about entrepreneurship, 
+            or working on side projects that could change how we interact with technology.
           </p>
         </div>
 
