@@ -19,7 +19,7 @@ const About = ({ data }) => {
 
         <div className="grid lg:grid-cols-3 gap-8 mb-16">
           {/* Contact Info */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-xl transition-all duration-300 bg-white/70 backdrop-blur-lg border border-white/20">
             <CardContent className="p-6">
               <div className="space-y-4">
                 <div className="flex items-center space-x-3">
