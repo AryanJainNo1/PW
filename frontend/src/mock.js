@@ -8,7 +8,7 @@ export const portfolioData = {
     email: "emailaryanjain@gmail.com",
     linkedin: "linkedin.com/in/aryan-jain-india",
     bio: "Passionate web developer and programmer with experience in full-stack development, cloud technologies, and artificial intelligence. Currently seeking new opportunities to contribute to innovative tech projects.",
-    profileImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face"
+    profileImage: "https://customer-assets.emergentagent.com/job_aryan-portfolio-2/artifacts/sn57pfkf_AJ.jpeg"
   },
   
   projects: [
