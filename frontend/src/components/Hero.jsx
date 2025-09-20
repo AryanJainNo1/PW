@@ -35,12 +35,13 @@ const Hero = ({ data }) => {
                 <span className="font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                   {data.name}
                 </span>
+                {' '}– Web Developer, AI Innovator & Builder
               </h1>
               <p className="text-xl text-gray-600 font-light leading-relaxed">
-                Web Developer & AI Enthusiast building smart, human-centered apps
+                Turning ideas into intelligent solutions with Python, AI, and full-stack development
               </p>
               <p className="text-lg text-gray-500 leading-relaxed max-w-2xl">
-                Creating innovative solutions that make a real difference in people's lives through technology and thoughtful design.
+                From leading IT operations to building innovative projects, I create technology that solves real-world problems and makes a meaningful impact.
               </p>
             </div>
 
