@@ -44,6 +44,8 @@ const Portfolio = () => {
         <Projects projects={portfolioData.projects} />
         <Skills skills={portfolioData.skills} />
         <Experience experience={portfolioData.experience} education={portfolioData.education} />
+        <Testimonials testimonials={portfolioData.testimonials} />
+        <CurrentWork currentWork={portfolioData.currentlyWorkingOn} />
         <Contact />
       </main>
       <Footer />
