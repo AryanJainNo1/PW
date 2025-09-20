@@ -107,7 +107,7 @@ const Experience = ({ experience, education }) => {
               {/* Current Education */}
               <div className="relative flex items-center">
                 <div className="flex-1 text-right pr-8">
-                  <div className="bg-green-50 rounded-lg p-4">
+                  <div className="bg-green-100/80 backdrop-blur-sm rounded-lg p-4 border border-green-200/50 shadow-lg">
                     <h4 className="font-semibold text-green-800">Current Studies</h4>
                     <p className="text-green-600">High School Senior at JPGS</p>
                     <p className="text-sm text-green-500">2024 - 2026</p>
