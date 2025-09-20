@@ -63,7 +63,7 @@ const Experience = ({ experience, education }) => {
             
             <div className="space-y-6">
               {education.map((edu, index) => (
-                <Card key={index} className="hover:shadow-lg transition-shadow duration-300">
+                <Card key={index} className="hover:shadow-xl transition-all duration-300 bg-white/70 backdrop-blur-lg border border-white/20">
                   <CardContent className="p-6">
                     <div className="space-y-4">
                       <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between">
