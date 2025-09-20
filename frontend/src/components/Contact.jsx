@@ -145,7 +145,7 @@ const Contact = () => {
           </div>
 
           {/* Contact Form */}
-          <Card className="shadow-lg">
+          <Card className="shadow-xl bg-white/70 backdrop-blur-lg border border-white/20">
             <CardHeader>
               <CardTitle className="text-2xl text-center">Send a Message</CardTitle>
             </CardHeader>
