@@ -98,7 +98,7 @@ const Experience = ({ experience, education }) => {
         </div>
 
         {/* Timeline Visualization */}
-        <div className="mt-16 p-8 bg-white rounded-2xl shadow-sm">
+        <div className="mt-16 p-8 bg-white/40 backdrop-blur-lg rounded-2xl shadow-xl border border-white/30">
           <h3 className="text-2xl font-semibold text-gray-900 mb-8 text-center">Journey Timeline</h3>
           <div className="relative">
             <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-gray-300"></div>
