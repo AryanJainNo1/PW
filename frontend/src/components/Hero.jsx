@@ -47,17 +47,17 @@ const Hero = ({ data }) => {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button 
                 onClick={scrollToAbout}
-                className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105"
+                className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 shadow-lg"
               >
-                Explore My Work
+                View My Work
                 <ArrowDown className="ml-2 h-5 w-5" />
               </Button>
               <Button 
                 variant="outline"
-                onClick={openLinkedIn}
-                className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105"
+                onClick={() => window.open(`mailto:${data.email}`)}
+                className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 shadow-lg"
               >
-                View LinkedIn
+                Let's Talk
                 <ExternalLink className="ml-2 h-5 w-5" />
               </Button>
             </div>
