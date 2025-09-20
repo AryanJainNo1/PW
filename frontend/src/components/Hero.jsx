@@ -78,10 +78,10 @@ const Hero = ({ data }) => {
             </div>
             
             {/* Floating Elements */}
-            <div className="absolute -top-4 -right-4 bg-white rounded-2xl shadow-lg p-4 animate-bounce">
+            <div className="absolute -top-4 -right-4 bg-white/20 backdrop-blur-lg rounded-2xl shadow-lg p-4 animate-bounce border border-white/30">
               <div className="text-2xl">💻</div>
             </div>
-            <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-lg p-4 animate-bounce" style={{animationDelay: '1s'}}>
+            <div className="absolute -bottom-4 -left-4 bg-white/20 backdrop-blur-lg rounded-2xl shadow-lg p-4 animate-bounce border border-white/30" style={{animationDelay: '1s'}}>
               <div className="text-2xl">🚀</div>
             </div>
           </div>
