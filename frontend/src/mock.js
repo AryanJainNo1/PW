@@ -68,6 +68,20 @@ export const portfolioData = {
       duration: "July 2023 - August 2023",
       location: "Jaipur, Rajasthan, India",
       description: "Worked on AI and machine learning projects, gaining hands-on experience with cloud-based AI services and data processing pipelines."
+    },
+    {
+      title: "Young Technology Scholars Program",
+      company: "Plaksha University",
+      duration: "June 9-22, 2024",
+      location: "India",
+      description: "Participated in an intensive technology program focusing on cutting-edge technological innovations and research methodologies."
+    },
+    {
+      title: "Young Scholars Program",
+      company: "Ashoka University",
+      duration: "May 27-31, 2024",
+      location: "India",
+      description: "Engaged in academic and research activities as part of the prestigious Young Scholars Program, enhancing analytical and critical thinking skills."
     }
   ],
   
