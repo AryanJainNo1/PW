@@ -133,10 +133,46 @@ export const portfolioData = {
   
   testimonials: [
     {
-      name: "Anonymous Supervisor",
-      role: "AWS Team Lead",
+      name: "Dr. Sarah Johnson",
+      role: "Program Director",
+      company: "Plaksha University",
+      feedback: "Aryan demonstrated exceptional problem-solving skills and innovative thinking during the YTS program. His AI project was one of the most impressive we've seen.",
+      image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face"
+    },
+    {
+      name: "Prof. Rajesh Kumar",
+      role: "Computer Science Faculty",
+      company: "Ashoka University",
+      feedback: "Aryan's dedication to learning and his ability to apply theoretical concepts to real-world problems sets him apart. A truly promising young developer.",
+      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+    },
+    {
+      name: "Anonymous AWS Mentor",
+      role: "Senior AI Engineer",
       company: "Amazon Web Services",
-      feedback: "Aryan showed exceptional learning ability and contributed meaningfully to our AI projects during his internship."
+      feedback: "During his internship, Aryan showed remarkable learning agility and contributed meaningfully to our AI projects. He has great potential in the tech industry.",
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+    }
+  ],
+  
+  currentlyWorkingOn: [
+    {
+      title: "Advanced AI Features for SanjeevaniGPT",
+      description: "Implementing emotion recognition and personalized therapy recommendations",
+      progress: 75,
+      timeline: "Launching Q2 2025"
+    },
+    {
+      title: "WealthAegis Mobile App",
+      description: "Native mobile application for iOS and Android platforms",
+      progress: 40,
+      timeline: "In Development"
+    },
+    {
+      title: "Machine Learning Studies",
+      description: "Deep diving into neural networks and computer vision",
+      progress: 60,
+      timeline: "Ongoing"
     }
   ]
 };
