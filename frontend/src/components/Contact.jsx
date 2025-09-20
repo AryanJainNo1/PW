@@ -116,7 +116,7 @@ const Contact = () => {
 
             <div className="space-y-4">
               {contactInfo.map((info, index) => (
-                <Card key={index} className="hover:shadow-md transition-shadow duration-300">
+                <Card key={index} className="hover:shadow-lg transition-all duration-300 bg-white/70 backdrop-blur-lg border border-white/20">
                   <CardContent className="p-4">
                     <div className="flex items-center space-x-4">
                       <div className="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600">
