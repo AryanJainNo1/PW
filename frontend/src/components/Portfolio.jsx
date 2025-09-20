@@ -6,6 +6,8 @@ import About from './About';
 import Projects from './Projects';
 import Skills from './Skills';
 import Experience from './Experience';
+import Testimonials from './Testimonials';
+import CurrentWork from './CurrentWork';
 import Contact from './Contact';
 import Footer from './Footer';
 import { Toaster } from './ui/toaster';
