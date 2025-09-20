@@ -5,8 +5,12 @@ import { Briefcase, Calendar, MapPin } from 'lucide-react';
 
 const Experience = ({ experience, education }) => {
   return (
-    <section className="py-20 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-20 bg-gradient-to-br from-gray-50/80 via-purple-50/20 to-white relative">
+      {/* Glassmorphism background elements */}
+      <div className="absolute top-20 left-10 w-72 h-72 bg-purple-200/10 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-20 right-10 w-64 h-64 bg-indigo-200/10 rounded-full blur-3xl"></div>
+      
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-light text-gray-900 mb-6">
             Experience & <span className="font-bold">Journey</span>
