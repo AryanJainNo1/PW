@@ -122,7 +122,7 @@ const Experience = ({ experience, education }) => {
                 <div className="flex-1 pr-8"></div>
                 <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-purple-500 rounded-full border-4 border-white shadow-lg"></div>
                 <div className="flex-1 pl-8">
-                  <div className="bg-purple-50 rounded-lg p-4">
+                  <div className="bg-purple-100/80 backdrop-blur-sm rounded-lg p-4 border border-purple-200/50 shadow-lg">
                     <h4 className="font-semibold text-purple-800">Young Technology Scholars</h4>
                     <p className="text-purple-600">Plaksha University</p>
                     <p className="text-sm text-purple-500">June 9-22, 2024</p>
@@ -133,7 +133,7 @@ const Experience = ({ experience, education }) => {
               {/* Ashoka YSP Program */}
               <div className="relative flex items-center">
                 <div className="flex-1 text-right pr-8">
-                  <div className="bg-indigo-50 rounded-lg p-4">
+                  <div className="bg-indigo-100/80 backdrop-blur-sm rounded-lg p-4 border border-indigo-200/50 shadow-lg">
                     <h4 className="font-semibold text-indigo-800">Young Scholars Program</h4>
                     <p className="text-indigo-600">Ashoka University</p>
                     <p className="text-sm text-indigo-500">May 27-31, 2024</p>
@@ -148,7 +148,7 @@ const Experience = ({ experience, education }) => {
                 <div className="flex-1 pr-8"></div>
                 <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow-lg"></div>
                 <div className="flex-1 pl-8">
-                  <div className="bg-blue-50 rounded-lg p-4">
+                  <div className="bg-blue-100/80 backdrop-blur-sm rounded-lg p-4 border border-blue-200/50 shadow-lg">
                     <h4 className="font-semibold text-blue-800">AWS AI Internship</h4>
                     <p className="text-blue-600">Amazon Web Services</p>
                     <p className="text-sm text-blue-500">July - August 2023</p>
@@ -159,7 +159,7 @@ const Experience = ({ experience, education }) => {
               {/* Previous Education */}
               <div className="relative flex items-center">
                 <div className="flex-1 text-right pr-8">
-                  <div className="bg-gray-50 rounded-lg p-4">
+                  <div className="bg-gray-100/80 backdrop-blur-sm rounded-lg p-4 border border-gray-200/50 shadow-lg">
                     <h4 className="font-semibold text-gray-800">Secondary Education</h4>
                     <p className="text-gray-600">Jayshree Periwal International School</p>
                     <p className="text-sm text-gray-500">2022 - 2024</p>
