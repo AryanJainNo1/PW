@@ -54,7 +54,7 @@ const Skills = ({ skills }) => {
         {/* Skills Categories */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           {Object.entries(skillCategories).map(([category, categorySkills]) => (
-            <Card key={category} className="hover:shadow-lg transition-shadow duration-300">
+            <Card key={category} className="hover:shadow-xl transition-all duration-300 bg-white/70 backdrop-blur-lg border border-white/20">
               <CardHeader className="pb-3">
                 <CardTitle className="flex items-center space-x-2 text-lg">
                   {getSkillIcon(category)}
