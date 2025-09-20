@@ -86,8 +86,12 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section id="contact" className="py-20 bg-gradient-to-br from-gray-50/80 via-blue-50/20 to-white relative">
+      {/* Glassmorphism background elements */}
+      <div className="absolute top-10 left-10 w-80 h-80 bg-blue-200/10 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-10 right-10 w-72 h-72 bg-cyan-200/10 rounded-full blur-3xl"></div>
+      
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-light text-gray-900 mb-6">
             Get In <span className="font-bold">Touch</span>
