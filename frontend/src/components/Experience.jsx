@@ -117,6 +117,32 @@ const Experience = ({ experience, education }) => {
                 <div className="flex-1 pl-8"></div>
               </div>
 
+              {/* Plaksha YTS Program */}
+              <div className="relative flex items-center">
+                <div className="flex-1 pr-8"></div>
+                <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-purple-500 rounded-full border-4 border-white shadow-lg"></div>
+                <div className="flex-1 pl-8">
+                  <div className="bg-purple-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-purple-800">Young Technology Scholars</h4>
+                    <p className="text-purple-600">Plaksha University</p>
+                    <p className="text-sm text-purple-500">June 9-22, 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Ashoka YSP Program */}
+              <div className="relative flex items-center">
+                <div className="flex-1 text-right pr-8">
+                  <div className="bg-indigo-50 rounded-lg p-4">
+                    <h4 className="font-semibold text-indigo-800">Young Scholars Program</h4>
+                    <p className="text-indigo-600">Ashoka University</p>
+                    <p className="text-sm text-indigo-500">May 27-31, 2024</p>
+                  </div>
+                </div>
+                <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-indigo-500 rounded-full border-4 border-white shadow-lg"></div>
+                <div className="flex-1 pl-8"></div>
+              </div>
+
               {/* AWS Internship */}
               <div className="relative flex items-center">
                 <div className="flex-1 pr-8"></div>
