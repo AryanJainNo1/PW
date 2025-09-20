@@ -90,7 +90,7 @@ const Header = ({ activeSection }) => {
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
           <div className="md:hidden">
-            <div className="px-2 pt-2 pb-6 space-y-1 bg-white border-t">
+            <div className="px-2 pt-2 pb-6 space-y-1 bg-white/90 backdrop-blur-lg border-t border-white/20 shadow-lg">
               {navItems.map((item) => (
                 <button
                   key={item.id}
