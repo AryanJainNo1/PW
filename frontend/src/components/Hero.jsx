@@ -37,10 +37,10 @@ const Hero = ({ data }) => {
                 </span>
               </h1>
               <p className="text-xl text-gray-600 font-light leading-relaxed">
-                {data.title}
+                Web Developer & AI Enthusiast building smart, human-centered apps
               </p>
               <p className="text-lg text-gray-500 leading-relaxed max-w-2xl">
-                {data.bio}
+                Creating innovative solutions that make a real difference in people's lives through technology and thoughtful design.
               </p>
             </div>
 
