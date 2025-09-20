@@ -75,21 +75,25 @@ const Projects = ({ projects }) => {
                         {project.category}
                       </Badge>
                     </div>
-                    <p className="text-gray-600 leading-relaxed">
+                    <p className="text-gray-600 leading-relaxed mb-3">
                       {project.description}
                     </p>
-                  </div>
-
-                  <div>
-                    <h4 className="font-semibold text-gray-900 mb-2">Key Features:</h4>
-                    <ul className="space-y-1">
-                      {project.features.map((feature, idx) => (
-                        <li key={idx} className="text-sm text-gray-600 flex items-center">
-                          <div className="w-1.5 h-1.5 bg-blue-600 rounded-full mr-2"></div>
-                          {feature}
-                        </li>
-                      ))}
-                    </ul>
+                    
+                    {/* Challenge → Solution → Impact */}
+                    <div className="space-y-3 mb-4">
+                      <div className="bg-red-50/50 rounded-lg p-3 border-l-4 border-red-400">
+                        <h4 className="font-semibold text-red-800 text-sm mb-1">Challenge</h4>
+                        <p className="text-red-700 text-sm">{project.challenge}</p>
+                      </div>
+                      <div className="bg-blue-50/50 rounded-lg p-3 border-l-4 border-blue-400">
+                        <h4 className="font-semibold text-blue-800 text-sm mb-1">Solution</h4>
+                        <p className="text-blue-700 text-sm">{project.solution}</p>
+                      </div>
+                      <div className="bg-green-50/50 rounded-lg p-3 border-l-4 border-green-400">
+                        <h4 className="font-semibold text-green-800 text-sm mb-1">Impact</h4>
+                        <p className="text-green-700 text-sm font-medium">{project.impact}</p>
+                      </div>
+                    </div>
                   </div>
 
                   <div>
@@ -105,10 +109,10 @@ const Projects = ({ projects }) => {
 
                   <div className="pt-4">
                     <Button 
-                      className="w-full bg-gray-900 hover:bg-gray-800 text-white group"
+                      className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white group shadow-lg"
                       onClick={() => console.log(`View ${project.name} project`)}
                     >
-                      View Project Details
+                      View Case Study
                       <ExternalLink className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                     </Button>
                   </div>
