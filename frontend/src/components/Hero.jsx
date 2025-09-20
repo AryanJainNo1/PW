@@ -58,8 +58,16 @@ const Hero = ({ data }) => {
                 onClick={() => window.open(`mailto:${data.email}`)}
                 className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 shadow-lg"
               >
-                Let's Talk
+                Hire Me
                 <ExternalLink className="ml-2 h-5 w-5" />
+              </Button>
+              <Button 
+                variant="outline"
+                onClick={() => console.log('Download resume')}
+                className="border-blue-300 text-blue-700 hover:bg-blue-50 px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 shadow-lg"
+              >
+                Download Resume
+                <Download className="ml-2 h-5 w-5" />
               </Button>
             </div>
 
