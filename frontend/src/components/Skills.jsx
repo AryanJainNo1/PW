@@ -87,11 +87,11 @@ const Skills = ({ skills }) => {
         </div>
 
         {/* All Skills Overview */}
-        <div className="bg-gray-50 rounded-2xl p-8">
+        <div className="bg-white/40 backdrop-blur-lg rounded-2xl p-8 border border-white/30 shadow-xl">
           <h3 className="text-2xl font-semibold text-gray-900 mb-8 text-center">Skills Overview</h3>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {skills.technical.map((skill, index) => (
-              <div key={index} className="bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+              <div key={index} className="bg-white/60 backdrop-blur-sm rounded-lg p-4 shadow-md hover:shadow-lg transition-all border border-white/30">
                 <div className="flex justify-between items-center mb-2">
                   <span className="font-medium text-gray-900">{skill.name}</span>
                   <span className="text-sm text-gray-600">{skill.level}%</span>
