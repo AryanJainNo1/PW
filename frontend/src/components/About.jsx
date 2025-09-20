@@ -77,7 +77,7 @@ const About = ({ data }) => {
         </div>
 
         {/* Education Timeline */}
-        <div className="bg-gray-50 rounded-2xl p-8">
+        <div className="bg-white/40 backdrop-blur-lg rounded-2xl p-8 border border-white/30 shadow-xl">
           <h3 className="text-2xl font-semibold text-gray-900 mb-8 text-center">Education Journey</h3>
           <div className="space-y-6">
             {data.education.map((edu, index) => (
