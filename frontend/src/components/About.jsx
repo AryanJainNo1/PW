@@ -41,7 +41,7 @@ const About = ({ data }) => {
           </Card>
 
           {/* Languages */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-xl transition-all duration-300 bg-white/70 backdrop-blur-lg border border-white/20">
             <CardContent className="p-6">
               <h3 className="font-semibold text-gray-900 mb-4">Languages</h3>
               <div className="space-y-3">
