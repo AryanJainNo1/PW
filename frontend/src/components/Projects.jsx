@@ -39,7 +39,7 @@ const Projects = ({ projects }) => {
 
         <div className="grid lg:grid-cols-2 gap-8">
           {projects.map((project, index) => (
-            <Card key={project.id} className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 overflow-hidden">
+            <Card key={project.id} className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 overflow-hidden bg-white/70 backdrop-blur-lg border border-white/20">
               <div className={`h-2 bg-gradient-to-r ${getProjectGradient(project.name)}`}></div>
               
               <CardHeader className="p-0">
