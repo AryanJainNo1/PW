@@ -110,6 +110,16 @@ export const portfolioData = {
       name: "Inspirit AI Scholars Program",
       issuer: "Inspirit AI",
       recipient: "Aryan Jain"
+    },
+    {
+      name: "Young Technology Scholars Program",
+      issuer: "Plaksha University",
+      recipient: "Aryan Jain"
+    },
+    {
+      name: "Young Scholars Program",
+      issuer: "Ashoka University",
+      recipient: "Aryan Jain"
     }
   ],
   
